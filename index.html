@@ -1,0 +1,279 @@
+<! DOCTY>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nishu ❤️</title>
+
+<style>
+body{
+ margin:0;
+ font-family:'Segoe UI',sans-serif;
+ background:linear-gradient(135deg,#ff758c,#ff7eb3);
+ color:white;
+ text-align:center;
+ overflow-x:hidden;
+}
+
+/* Intro screen */
+#intro{
+ position:fixed;
+ top:0;
+ left:0;
+ width:100%;
+ height:100vh;
+ background:#000;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ z-index:10;
+}
+
+#intro h2{margin-bottom:30px}
+
+.gift{
+ font-size:90px;
+ cursor:pointer;
+ animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+ 0%,100%{transform:translateY(0)}
+ 50%{transform:translateY(-15px)}
+}
+
+/* Floating hearts */
+.heart{
+ position:fixed;
+ bottom:-20px;
+ font-size:20px;
+ animation:floatUp 8s linear infinite;
+ opacity:0.8;
+}
+
+@keyframes floatUp{
+ 0%{transform:translateY(0);opacity:1}
+ 100%{transform:translateY(-120vh);opacity:0}
+}
+
+/* Stars */
+.stars{
+ position:fixed;
+ width:100%;
+ height:100%;
+ top:0;
+ left:0;
+ background-image:radial-gradient(white 1px, transparent 1px);
+ background-size:40px 40px;
+ opacity:0.25;
+ z-index:-1;
+}
+
+header{padding:40px 20px}
+
+h1{font-size:3em;margin-bottom:10px}
+
+/* Slider */
+.slider{
+ width:90%;
+ max-width:500px;
+ margin:20px auto;
+ overflow:hidden;
+ border-radius:20px;
+ box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.slides{
+ display:flex;
+ width:400%;
+ animation:slide 16s infinite;
+}
+
+.slides img{
+ width:100%;
+ height:450px;
+ object-fit:cover;
+}
+
+@keyframes slide{
+ 0%{margin-left:0}
+ 20%{margin-left:0}
+ 25%{margin-left:-100%}
+ 45%{margin-left:-100%}
+ 50%{margin-left:-200%}
+ 70%{margin-left:-200%}
+ 75%{margin-left:-300%}
+ 95%{margin-left:-300%}
+ 100%{margin-left:0}
+}
+
+.message{
+ max-width:800px;
+ margin:40px auto;
+ background:rgba(0,0,0,0.25);
+ padding:30px;
+ border-radius:20px;
+ font-size:1.2em;
+ line-height:1.7;
+}
+
+button{
+ padding:14px 28px;
+ font-size:16px;
+ border:none;
+ border-radius:12px;
+ background:#ff2e63;
+ color:white;
+ cursor:pointer;
+ margin-top:20px;
+}
+
+.hidden{display:none}
+
+.timer{font-size:1.3em;margin-top:10px}
+
+.cake{font-size:70px;margin-top:20px;animation:bounce 1.5s infinite}
+
+footer{margin:40px 0;font-size:1.1em}
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- Intro gift screen -->
+<div id="intro">
+ <h2 id="typingText"></h2>
+ <div class="gift" onclick="openGift()">🎁</div>
+ <p>Tap the gift</p>
+</div>
+ <p>Tap the gift</p>
+</div>
+
+<div class="stars"></div>
+
+<!-- Music -->
+<audio id="bgmusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="playMusic()">Play Romantic Music ❤️</button>
+
+<script>
+function playMusic(){
+  document.getElementById("bgmusic").play();
+}
+</script>
+
+<header>
+<h1>Happy Birthday Nishu 🎂</h1>
+<h2>From Adi ❤️</h2>
+<p>A few of our beautiful memories together</p>
+
+<div class="timer" id="loveTimer"></div>
+
+<div class="cake">🎂</div>
+</header>
+
+<div class="slider">
+ <div class="slides">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+  <img src="photo4.jpg">
+ </div>
+</div>
+
+<button onclick="showMessage()">Click for a Message 💌</button>
+
+<div id="msg" class="message hidden">
+Looking back at everything we've been through, I realize that my favorite memories aren't just the big celebrations, but the small, 'nothing' moments we spent together.
+<br><br>
+Thank you for being my partner in every sense of the word—for the pep talks 🤝🏻, the late-night video calls 😚 and the way you always know exactly what I'm thinking before I say it 🫠.
+<br><br>
+You are growing into such an incredible version of yourself, and getting a front-row seat to your life is the greatest gift I've ever received.
+<br><br>
+<b>Happy Birthday, Cutie.</b> I can't wait to see what this next chapter holds for you.
+</div>
+
+<!-- Love Story Timeline -->
+<section style="max-width:900px;margin:60px auto;padding:20px;background:rgba(0,0,0,0.25);border-radius:20px;">
+<h2>Our Journey Together 💖</h2>
+<div style="margin-top:30px;text-align:left;font-size:1.1em;line-height:1.8">
+<p>🌟 <b>The Day We Met</b><br> The beginning of something beautiful. A moment that quietly changed my world forever.</p>
+
+<p>📸 <b>Our First Memories</b><br> Laughing together, sharing stories, and realizing how special you are to me.</p>
+
+<p>❤️ <b>Growing Together</b><br> Through every conversation, every late-night call, and every smile, we kept creating memories.</p>
+
+<p>🎂 <b>Today — Your Birthday</b><br> Celebrating the amazing person you are and how lucky I am to have you in my life.</p>
+
+<p>✨ <b>The Future</b><br> More adventures, more memories, and many more birthdays together.</p>
+</div>
+</section>
+
+<footer>
+Made with ❤️ by Adi
+</footer>
+
+<script>
+
+/* Typing intro text */
+const introMessage = "Nishu, you make my world beautiful... 💖";
+let index = 0;
+
+function typeText(){
+ const el = document.getElementById("typingText");
+ if(index < introMessage.length){
+   el.innerHTML += introMessage.charAt(index);
+   index++;
+   setTimeout(typeText,80);
+ }
+}
+
+typeText();
+
+function openGift(){
+ document.getElementById('intro').style.display='none';
+ confetti({particleCount:200,spread:120,origin:{y:0.6}});
+}
+
+function showMessage(){
+ document.getElementById('msg').classList.remove('hidden');
+ confetti({particleCount:180,spread:100,origin:{y:0.6}});
+}
+
+function createHeart(){
+ const heart=document.createElement('div');
+ heart.className='heart';
+ heart.innerHTML='❤️';
+ heart.style.left=Math.random()*100+'vw';
+ heart.style.fontSize=(15+Math.random()*20)+'px';
+ document.body.appendChild(heart);
+ setTimeout(()=>{heart.remove();},8000);
+}
+
+setInterval(createHeart,600);
+
+const startDate=new Date("2023-01-01");
+
+function updateTimer(){
+ const now=new Date();
+ const diff=now-startDate;
+ const days=Math.floor(diff/(1000*60*60*24));
+ const hours=Math.floor((diff/(1000*60*60))%24);
+ const minutes=Math.floor((diff/(1000*60))%60);
+ document.getElementById("loveTimer").innerHTML=
+ "❤️ We've been creating memories for "+days+" days "+hours+" hours "+minutes+" minutes";
+}
+
+setInterval(updateTimer,1000);
+updateTimer();
+
+</script>
+
+</body>
+</html>
